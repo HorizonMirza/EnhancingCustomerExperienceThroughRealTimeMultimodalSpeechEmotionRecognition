@@ -1,6 +1,6 @@
 # Real-Time Multimodal Speech Emotion Recognition
 
-Research on recognizing caller emotions in real time. [Read the paper (PDF)](Research%20Paper.pdf)
+Research on low-latency emotion recognition from speech and text in customer service. [Read the paper (PDF)](Research%20Paper.pdf)
 
 <table>
   <tr>

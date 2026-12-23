@@ -20,3 +20,5 @@ Research on low-latency emotion recognition from speech and text in customer ser
 ## Authors
 
 Nathan Valliant, Ivan Sebastian Edbert, Muhammad Mirza Wirya, and Samson Ndruru.
+
+Bina Nusantara University (BINUS), Indonesia.

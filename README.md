@@ -2,6 +2,8 @@
 
 Research on low-latency emotion recognition from speech and text in customer service. [Read the paper (PDF)](Research%20Paper.pdf)
 
+**Published:** [IEEE Xplore](https://ieeexplore.ieee.org/document/11699072)
+
 <table>
   <tr>
     <td width="50%"><a href="docs/paper/page-01.png"><img src="docs/paper/page-01.png" alt="Research paper, page 1 of 6" width="100%"></a></td>
@@ -17,8 +19,4 @@ Research on low-latency emotion recognition from speech and text in customer ser
   </tr>
 </table>
 
-## Authors
-
-Nathan Valliant, Ivan Sebastian Edbert, Muhammad Mirza Wirya, and Samson Ndruru.
-
-Bina Nusantara University (BINUS), Indonesia.
+© Muhammad Mirza Wirya & Nathan Valliant. [All rights reserved](LICENSE).

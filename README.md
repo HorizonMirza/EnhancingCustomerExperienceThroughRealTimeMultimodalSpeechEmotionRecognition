@@ -2,7 +2,7 @@
 
 Research on low-latency emotion recognition from speech and text in customer service. [Read the paper (PDF)](Research%20Paper.pdf)
 
-**Published:** [IEEE Xplore](https://ieeexplore.ieee.org/document/11699072)
+**Published:** ICIMTech 2026, [IEEE Xplore](https://ieeexplore.ieee.org/document/11699072) ([DOI](https://doi.org/10.1109/icimtech202671078.2026.11699072))
 
 <table>
   <tr>

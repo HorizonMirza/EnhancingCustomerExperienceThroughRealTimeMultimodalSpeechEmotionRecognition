@@ -1,4 +1,4 @@
-# Real-Time Multimodal Speech Emotion Recognition
+# Enhancing Customer Experience Through Real-Time Multimodal Speech Emotion Recognition
 
 Research on low-latency emotion recognition from speech and text in customer service. [Read the paper (PDF)](Research%20Paper.pdf)
 
